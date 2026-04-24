@@ -32,7 +32,7 @@ st.markdown("""
 st.title("👤 About Me")
 
 
-image_path = os.path.join("assets", "joshua.jpg")
+image_path = os.path.join("assets", "Joshua.jpg")
 
 col1, col2 = st.columns([1, 2])
 
